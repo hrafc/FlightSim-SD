@@ -1,0 +1,14 @@
+{
+  "name": "sky-dominance",
+  "version": "1.18.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node setup-vendor.mjs",
+    "start": "npx --yes http-server . -p 8000 -c-1",
+    "test": "node tests/tvc.test.mjs && node tests/aircraft-animation.test.mjs && node tests/operations.test.mjs && node tests/combat.test.mjs && node tests/departures.test.mjs && node tests/traffic.test.mjs && node tests/islands.test.mjs && node tests/roads.test.mjs && node tests/hangar.test.mjs && node tests/impact.test.mjs && node tests/gear.test.mjs && node tests/menu-audio.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  }
+}
